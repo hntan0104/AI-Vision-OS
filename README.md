@@ -157,7 +157,7 @@ Không cần internet: trọng số AI có sẵn trong bộ cài. Cấu hình ph
 
 > 📧 Email: [hntan0104@gmail.com](mailto:hntan0104@gmail.com)<br>
 > 📞 Phone: [+84 822 222 979](tel:+84822222979)
-
+> Facebook: https://www.facebook.com/share/1GszKv1tXE/?mibextid=wwXIfr
 ---
 
 <sub>© 2026 hntan0104. Phần mềm độc quyền, bảo lưu mọi quyền.</sub>
